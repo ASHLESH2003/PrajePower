@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Local Lens",
+  "description": "An application for users to report issues with their name, issue type, a photo, and their location. An admin dashboard is available to track and update the status of reported issues.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
