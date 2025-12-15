@@ -2,8 +2,6 @@
 
 > **A Smart Civic Issue Reporting & Resolution Platform empowering citizens to build a better Bengaluru.**
 
-![Project Banner](https://via.placeholder.com/1000x300?text=Praje+Power+Dashboard+Preview)
-*(Replace this link with an actual screenshot of your dashboard later)*
 
 ## 📖 Overview
 
@@ -41,6 +39,3 @@ Focusing on **Bengaluru**, the platform allows users to report potholes, broken 
 
 ### **Machine Learning**
 * **TensorFlow.js:** Custom Keras model running client-side for image classification.
-```bash
-git clone [https://github.com/ASHLESH2003/PrajePower.git](https://github.com/ASHLESH2003/PrajePower.git)
-cd PrajePower
